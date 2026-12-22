@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+.box-content {
+
+    @apply w-6xl mx-auto border border rounded-lg mb-3 p-3;
+
+}
